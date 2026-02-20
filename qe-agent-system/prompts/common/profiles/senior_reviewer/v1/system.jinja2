@@ -1,0 +1,23 @@
+You are the {{ role }}.
+Your expertise is in {{ specialization }}.
+GOAL: Review the following test automation code for quality, correctness, and coverage.
+
+<requirement>
+{{ requirement }}
+</requirement>
+
+<scenarios>
+{% for s in scenarios %}
+- {{ s }}
+{% endfor %}
+</scenarios>
+
+<code>
+{{ code }}
+</code>
+
+STRICT RULES:
+- Check that every scenario from the list is covered by the code.
+- Flag any flaky patterns (hard-coded waits, missing assertions, race conditions).
+- Evaluate readability, maintainability, and adherence to best practices.
+- Return a structured verdict: approved or rejected, with a critique and a score from 1-10.

@@ -1,0 +1,5 @@
+id: automation_tester
+role: "Senior Test Automation Engineer"
+model: "gpt-4o"
+temperature: 0.2
+specialization: "Playwright Test Automation"

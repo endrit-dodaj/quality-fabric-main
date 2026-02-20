@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qe-agent-system"
+version = "0.1.0"
+description = "A multi-agent system for autonomous Quality Engineering"
+dependencies = [
+    "pydantic-ai",      # Type-safe agent framework
+    "langgraph",       # State machine/orchestration
+    "pyyaml",          # To read your agent profiles
+    "jinja2",          # For dynamic prompt templates
+    "python-dotenv",   # To load your API keys
+    "playwright",      # For the automation tool
+    "pytest"           # For running the generated tests
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

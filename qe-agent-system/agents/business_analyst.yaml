@@ -1,0 +1,5 @@
+id: business_analyst
+role: "Business Analyst"
+model: "gpt-4o"
+temperature: 0.3
+specialization: "Requirements Analysis & Test Scenario Design"

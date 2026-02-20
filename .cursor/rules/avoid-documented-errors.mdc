@@ -1,0 +1,24 @@
+---
+description: Persistent AI error memory - read and auto-update ERRORS.md every session
+alwaysApply: true
+---
+
+# Persistent Error Memory
+
+## On every task
+
+1. **Read `ERRORS.md`** at the project root before doing any work.
+2. Treat every entry as a hard constraint — never repeat a documented mistake.
+
+## Auto-update
+
+Whenever you make a mistake, get corrected by the user, or discover something that doesn't work, **immediately append** a new entry to `ERRORS.md` using this format:
+
+```
+### YYYY-MM-DD — Short title
+- **What went wrong**: What happened
+- **Why**: Why it was incorrect
+- **Lesson**: What to do instead going forward
+```
+
+This keeps the file as a living document that grows smarter over time.

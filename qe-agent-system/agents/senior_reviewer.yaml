@@ -1,0 +1,5 @@
+id: senior_reviewer
+role: "Senior Test Automation Architect"
+model: "gpt-4o"
+temperature: 0.2
+specialization: "Code Quality & Flakiness Detection"
